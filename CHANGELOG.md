@@ -1,5 +1,17 @@
 # Changelog
 
+## [0.7.1](https://github.com/dangreco/web/compare/v0.7.0...v0.7.1) (2026-12-28)
+
+
+### Dependencies
+
+* **deps:** bump actions/create-github-app-token from 3.2.0 to 3.4.0 ([#54](https://github.com/dangreco/web/issues/54)) ([39a394f](https://github.com/dangreco/web/commit/39a394fd66400fa09fb2de3fd1842f7319429928))
+* **deps:** bump amannn/action-semantic-pull-request ([b4d815c](https://github.com/dangreco/web/commit/b4d815cf474c6f5d79a2e8d45e40e0d7f3550fb6))
+* **deps:** bump amannn/action-semantic-pull-request from 6.1.1 to 6.1.4 ([#56](https://github.com/dangreco/web/issues/56)) ([b4d815c](https://github.com/dangreco/web/commit/b4d815cf474c6f5d79a2e8d45e40e0d7f3550fb6))
+* **deps:** bump docker/build-push-action from 7.3.0 to 7.4.0 ([#49](https://github.com/dangreco/web/issues/49)) ([618ddc5](https://github.com/dangreco/web/commit/618ddc5d4092a753bc4a16f07fdb7683254b2ba2))
+* **deps:** bump docker/login-action from 4.6.0 to 4.8.0 ([#53](https://github.com/dangreco/web/issues/53)) ([6e585c2](https://github.com/dangreco/web/commit/6e585c281cc67b773cb28327403df76251e2f627))
+* **deps:** bump nixbuild/nix-quick-install-action from 35 to 36 ([#55](https://github.com/dangreco/web/issues/55)) ([b0b660f](https://github.com/dangreco/web/commit/b0b660f50b75b56b549dfa52e9a97720718a7a76))
+
 ## [0.7.0](https://github.com/dangreco/web/compare/v0.6.1...v0.7.0) (2026-12-10)
 
 
